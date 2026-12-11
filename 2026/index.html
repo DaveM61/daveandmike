@@ -10,33 +10,347 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root { --accent:#5E82A0; --bg:#F0EDE7; --text:#1C1A18; --muted:#8A7F76; --rule:#D8D2CA; }
+    :root { --accent:#5E82A0; --bg:#F0EDE7; --text:#1C1A18; --rule:#D8D2CA; }
     body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--text); padding:2rem 1rem 4rem; -webkit-font-smoothing:antialiased; }
-    header { text-align:center; margin-bottom:2rem; }
+    header { text-align:center; margin-bottom:1rem; }
     header img { width:110px; height:auto; }
-    h1 { font-family:'Cormorant Garamond',serif; font-weight:400; font-style:italic; font-size:clamp(2.2rem,6vw,3.6rem); margin-top:.75rem; }
-    header p { color:var(--muted); margin-top:.5rem; }
-    main { max-width:760px; margin:0 auto; }
-    figure { margin-bottom:2rem; box-shadow:0 2px 14px rgba(0,0,0,.12); }
-    figure img { display:block; width:100%; height:auto; }
+    h1, h2 { font-family:'Cormorant Garamond',serif; font-weight:400; font-style:italic; text-align:center; }
+    h1 { font-size:clamp(2.2rem,6vw,3.6rem); margin-top:.75rem; }
+    h2 { font-size:2rem; margin:2.5rem 0 1.25rem; border-top:1px solid var(--rule); padding-top:1.25rem; }
+    main { max-width:1000px; margin:0 auto; }
+    .grid { display:flex; flex-wrap:wrap; justify-content:center; align-items:flex-start; gap:1.5rem; }
+    figure { width:calc(50% - .75rem); box-shadow:0 2px 14px rgba(0,0,0,.12); }
+    figure img { display:block; width:100%; height:auto; cursor:zoom-in; }
     figcaption { background:var(--accent); color:#fff; padding:.8rem 1rem; text-align:center; line-height:1.4; }
+    @media (max-width:640px) { figure { width:100%; } }
+    dialog { margin:auto; border:0; background:transparent; max-width:96vw; max-height:96vh; cursor:zoom-out; }
+    dialog::backdrop { background:rgba(0,0,0,.9); }
+    dialog img { display:block; max-width:96vw; max-height:80vh; margin:0 auto; }
+    dialog p { background:var(--accent); color:#fff; padding:.8rem 1rem; text-align:center; line-height:1.4; max-width:800px; margin:0 auto; }
   </style>
 </head>
 <body>
   <header>
     <a href="https://daveandmike.net"><img src="../assets/dnm_logo.svg" alt="dave&amp;mike"></a>
     <h1>Our 2026 in Photos</h1>
-    <p>More photos coming soon.</p>
   </header>
   <main>
-    <figure>
-      <img src="photos/20260108-124.jpg" alt="Dave with grand-nephews (and brothers) James (#19), Pieter (#27), and Bernie (#29)">
-      <figcaption>Dave with grand-nephews (and brothers) James (#19), Pieter (#27), and Bernie (#29)</figcaption>
-    </figure>
-    <figure>
-      <img src="photos/20260603-124.jpg" alt="Dave and Mike in the Italian countryside">
-      <figcaption>Tuscany, June 2026</figcaption>
-    </figure>
+    <h2>January</h2>
+    <div class="grid">
+      <figure>
+        <img src="photos/20260108-124.jpg" width="1600" height="1583" loading="lazy" alt="Dave with grand-nephews (and brothers) James (#19), Pieter (#27), and Bernie (#29)">
+        <figcaption>Dave with grand-nephews (and brothers) James (#19), Pieter (#27), and Bernie (#29)</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260109-154.jpg" width="1600" height="1191" loading="lazy" alt="In NYC with our nieces Katie and Jackie, and Jackie&#x27;s husband Willem">
+        <figcaption>In NYC with our nieces Katie and Jackie, and Jackie&#x27;s husband Willem</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260120-177.jpg" width="1600" height="1200" loading="lazy" alt="Breckenridge with our nephew Bret and his son William (grand-nephew #15)">
+        <figcaption>Breckenridge with our nephew Bret and his son William (grand-nephew #15)</figcaption>
+      </figure>
+    </div>
+    <h2>February</h2>
+    <div class="grid">
+      <figure>
+        <img src="photos/20260214-115.jpg" width="1600" height="1200" loading="lazy" alt="A bluebird sky day at Breck">
+        <figcaption>A bluebird sky day at Breck</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260214-118.jpg" width="1465" height="1600" loading="lazy" alt="Telluride, Colorado">
+        <figcaption>Telluride, Colorado</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260220-161.jpg" width="1600" height="1200" loading="lazy" alt="Après-ski – the best!">
+        <figcaption>Après-ski – the best!</figcaption>
+      </figure>
+    </div>
+    <h2>March</h2>
+    <div class="grid">
+      <figure>
+        <img src="photos/20260314-105.jpg" width="1600" height="1200" loading="lazy" alt="Our annual walk along the beach in Naples, FL">
+        <figcaption>Our annual walk along the beach in Naples, FL</figcaption>
+      </figure>
+    </div>
+    <h2>April</h2>
+    <div class="grid">
+      <figure>
+        <img src="photos/20260408-104.jpg" width="1200" height="1600" loading="lazy" alt="Making homemade tortellini">
+        <figcaption>Making homemade tortellini</figcaption>
+      </figure>
+    </div>
+    <h2>May</h2>
+    <div class="grid">
+      <figure>
+        <img src="photos/20260502-100.jpg" width="1200" height="1600" loading="lazy" alt="Watching the Kentucky Derby with our friends in Bluffton, SC">
+        <figcaption>Watching the Kentucky Derby with our friends in Bluffton, SC</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260506-114.jpg" width="1200" height="1600" loading="lazy" alt="We still enjoy every beautiful sunrise over the skyline">
+        <figcaption>We still enjoy every beautiful sunrise over the skyline</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260514-130.jpg" width="1600" height="1200" loading="lazy" alt="Our villa near Ostuni, Italy">
+        <figcaption>Our villa near Ostuni, Italy</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260514-135.jpg" width="1200" height="1600" loading="lazy" alt="Puglia is known for its trulli: stone huts first built as farm shelters, storehouses and homes. Built without mortar, legend says, so they could be quickly taken apart when the tax collector came.">
+        <figcaption>Puglia is known for its trulli: stone huts first built as farm shelters, storehouses and homes. Built without mortar, legend says, so they could be quickly taken apart when the tax collector came.</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260517-153.jpg" width="1200" height="1600" loading="lazy" alt="Ostuni, the White City. Atop this column stands Sant&#x27;Oronzo, honored for sparing the town from the plague.">
+        <figcaption>Ostuni, the White City. Atop this column stands Sant&#x27;Oronzo, honored for sparing the town from the plague.</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260517-160.jpg" width="1200" height="1600" loading="lazy" alt="Italian style">
+        <figcaption>Italian style</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260517-174.jpg" width="1600" height="1200" loading="lazy" alt="Ostuni, Italy. Its whitewash is lime, which brightened the narrow lanes and was once prized as a disinfectant against the plague.">
+        <figcaption>Ostuni, Italy. Its whitewash is lime, which brightened the narrow lanes and was once prized as a disinfectant against the plague.</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260521-192.jpg" width="1200" height="1600" loading="lazy" alt="Matera, Italy – one of the oldest continuously inhabited places in the world">
+        <figcaption>Matera, Italy – one of the oldest continuously inhabited places in the world</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260521-206.jpg" width="1600" height="1200" loading="lazy" alt="Jane &amp; Chuck in Matera">
+        <figcaption>Jane &amp; Chuck in Matera</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260521-209.jpg" width="1200" height="1600" loading="lazy" alt="The ravine at Matera. People have lived in caves here for some 9,000 years. By the 1950s it was so poor that the government moved thousands out; today it&#x27;s a UNESCO World Heritage Site.">
+        <figcaption>The ravine at Matera. People have lived in caves here for some 9,000 years. By the 1950s it was so poor that the government moved thousands out; today it&#x27;s a UNESCO World Heritage Site.</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260521-210.jpg" width="1200" height="1600" loading="lazy" alt="One of the caves across the ravine from Matera">
+        <figcaption>One of the caves across the ravine from Matera</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260521-245.jpg" width="1200" height="1600" loading="lazy" alt="Inside one of Matera&#x27;s caves, where whole families once lived with their livestock">
+        <figcaption>Inside one of Matera&#x27;s caves, where whole families once lived with their livestock</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260521-261.jpg" width="1600" height="1200" loading="lazy" alt="Matera&#x27;s old cave districts are called the Sassi, Italian for “stones.” They&#x27;ve stood in for ancient Jerusalem in films, including The Passion of the Christ.">
+        <figcaption>Matera&#x27;s old cave districts are called the Sassi, Italian for “stones.” They&#x27;ve stood in for ancient Jerusalem in films, including The Passion of the Christ.</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260521-276.jpg" width="1600" height="1430" loading="lazy" alt="Drinks in Matera before our dinner reservation">
+        <figcaption>Drinks in Matera before our dinner reservation</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260521-290.jpg" width="1200" height="1600" loading="lazy" alt="Matera at night is beautiful">
+        <figcaption>Matera at night is beautiful</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260521-294.jpg" width="1200" height="1600" loading="lazy" alt="Matera at night, when the old stone city glows like a nativity scene">
+        <figcaption>Matera at night, when the old stone city glows like a nativity scene</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260523-306.jpg" width="1200" height="1600" loading="lazy" alt="Enjoying the Adriatic beach near our villa">
+        <figcaption>Enjoying the Adriatic beach near our villa</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260524-313.jpg" width="1600" height="1200" loading="lazy" alt="We loved living the outdoor lifestyle">
+        <figcaption>We loved living the outdoor lifestyle</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260524-333.jpg" width="1200" height="1600" loading="lazy" alt="Peacocks seem to be all over Italy. This one lives next door to our villa near Ostuni. They are VERY LOUD.">
+        <figcaption>Peacocks seem to be all over Italy. This one lives next door to our villa near Ostuni. They are VERY LOUD.</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260526-339.jpg" width="886" height="1600" loading="lazy" alt="At our orecchiette pasta-making class">
+        <figcaption>At our orecchiette pasta-making class</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260526-345.jpg" width="1500" height="1600" loading="lazy" alt="Pasta maestros">
+        <figcaption>Pasta maestros</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260526-348.jpg" width="1600" height="1200" loading="lazy" alt="Orecchiette means “little ears,” and you shape each one with a knife">
+        <figcaption>Orecchiette means “little ears,” and you shape each one with a knife</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260530-374.jpg" width="1600" height="1200" loading="lazy" alt="In Alberobello, home to more than 1,500 trulli">
+        <figcaption>In Alberobello, home to more than 1,500 trulli</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260530-382.jpg" width="1200" height="1600" loading="lazy" alt="Alberobello&#x27;s trulli earned it a place on the UNESCO World Heritage list in 1996">
+        <figcaption>Alberobello&#x27;s trulli earned it a place on the UNESCO World Heritage list in 1996</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260530-389.jpg" width="1200" height="1600" loading="lazy" alt="Many trullo roofs are topped with a decorative stone pinnacle, said to be the builder&#x27;s signature">
+        <figcaption>Many trullo roofs are topped with a decorative stone pinnacle, said to be the builder&#x27;s signature</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260530-408.jpg" width="1600" height="1200" loading="lazy" alt="With Mike&#x27;s sister Mary in Locorotondo">
+        <figcaption>With Mike&#x27;s sister Mary in Locorotondo</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260530-442.jpg" width="1600" height="1200" loading="lazy" alt="Our Ostuni villa at night: the sky, the lighting, the pool. It was all magical.">
+        <figcaption>Our Ostuni villa at night: the sky, the lighting, the pool. It was all magical.</figcaption>
+      </figure>
+    </div>
+    <h2>June</h2>
+    <div class="grid">
+      <figure>
+        <img src="photos/20260601-109.jpg" width="1200" height="1600" loading="lazy" alt="Sunset in Tuscany, the second part of our trip, near Arezzo">
+        <figcaption>Sunset in Tuscany, the second part of our trip, near Arezzo</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260602-111.jpg" width="1600" height="1200" loading="lazy" alt="The view from our Tuscan villa">
+        <figcaption>The view from our Tuscan villa</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260603-124.jpg" width="1600" height="1200" loading="lazy" alt="On a day trip to Pienza">
+        <figcaption>On a day trip to Pienza</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260603-127.jpg" width="1200" height="1600" loading="lazy" alt="Iconic Tuscan landscape from Pienza">
+        <figcaption>Iconic Tuscan landscape from Pienza</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260603-136.jpg" width="1200" height="1600" loading="lazy" alt="In the gardens of the papal palace. Pope Pius II, born here, built the palace and rebuilt his hometown as the ideal Renaissance town.">
+        <figcaption>In the gardens of the papal palace. Pope Pius II, born here, built the palace and rebuilt his hometown as the ideal Renaissance town.</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260603-171.jpg" width="1200" height="1600" loading="lazy" alt="No, this is not AI generated. We had an incredible lunch at La Pecora Bianca at Podere Spedalone.">
+        <figcaption>No, this is not AI generated. We had an incredible lunch at La Pecora Bianca at Podere Spedalone.</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260603-177.jpg" width="1600" height="1200" loading="lazy" alt="Chuck &amp; Jane&#x27;s friends from Colorado Springs joined us for about a week">
+        <figcaption>Chuck &amp; Jane&#x27;s friends from Colorado Springs joined us for about a week</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260603-181.jpg" width="1200" height="1600" loading="lazy" alt="The colors of Tuscany, just outside the little town of Pergine">
+        <figcaption>The colors of Tuscany, just outside the little town of Pergine</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260603-182.jpg" width="1200" height="1600" loading="lazy" alt="Sunset just outside Pergine">
+        <figcaption>Sunset just outside Pergine</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260605-193.jpg" width="1200" height="1600" loading="lazy" alt="Golden hour just outside Pergine">
+        <figcaption>Golden hour just outside Pergine</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260606-224.jpg" width="1600" height="1200" loading="lazy" alt="At Castello di Verrazzano before the wine dinner">
+        <figcaption>At Castello di Verrazzano before the wine dinner</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260607-240.jpg" width="1600" height="1200" loading="lazy" alt="Those Tuscan colors, just outside Pergine">
+        <figcaption>Those Tuscan colors, just outside Pergine</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260608-276.jpg" width="1600" height="1200" loading="lazy" alt="Overlooking Greve on our weekend at Castello di Verrazzano">
+        <figcaption>Overlooking Greve on our weekend at Castello di Verrazzano</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260610-281.jpg" width="1200" height="1600" loading="lazy" alt="Castello di Verrazzano, home of explorer Giovanni da Verrazzano, the first European to sail into New York Harbor (1524). New York&#x27;s Verrazzano Bridge is named for him.">
+        <figcaption>Castello di Verrazzano, home of explorer Giovanni da Verrazzano, the first European to sail into New York Harbor (1524). New York&#x27;s Verrazzano Bridge is named for him.</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260610-317.jpg" width="1200" height="1600" loading="lazy" alt="At Castello di Verrazzano, where wine has been made for nearly 900 years">
+        <figcaption>At Castello di Verrazzano, where wine has been made for nearly 900 years</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260610-325.jpg" width="1600" height="1200" loading="lazy" alt="One of our last days … hard to leave such a beautiful place">
+        <figcaption>One of our last days … hard to leave such a beautiful place</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260613-335.jpg" width="1600" height="1200" loading="lazy" alt="We got to see our friend and sister Sabrina several times this year. Here we&#x27;re having an aperitivo near the home she just bought.">
+        <figcaption>We got to see our friend and sister Sabrina several times this year. Here we&#x27;re having an aperitivo near the home she just bought.</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260622-999.jpg" width="1067" height="1600" loading="lazy" alt="Hmm … a little over 100 bottles of wine in 6 weeks. Not bad.">
+        <figcaption>Hmm … a little over 100 bottles of wine in 6 weeks. Not bad.</figcaption>
+      </figure>
+    </div>
+    <h2>July</h2>
+    <div class="grid">
+      <figure>
+        <img src="photos/20260705-013.jpg" width="1600" height="1200" loading="lazy" alt="The Fourth of July fireworks were truly spectacular for America&#x27;s 250th">
+        <figcaption>The Fourth of July fireworks were truly spectacular for America&#x27;s 250th</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260718-022.jpg" width="1200" height="1600" loading="lazy" alt="Isabella Stewart Gardner Museum, Boston">
+        <figcaption>Isabella Stewart Gardner Museum, Boston</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260719-101.jpg" width="1600" height="1131" loading="lazy" alt="A great little law school mini-reunion">
+        <figcaption>A great little law school mini-reunion</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260726-058.jpg" width="1200" height="1600" loading="lazy" alt="Grand-nephew Bernie (#29), seven months later, at Jackie and Willem&#x27;s new Catskill home">
+        <figcaption>Grand-nephew Bernie (#29), seven months later, at Jackie and Willem&#x27;s new Catskill home</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260726-061.jpg" width="1207" height="1600" loading="lazy" alt="And Mr. Pieter (grand-nephew #27), quite the character">
+        <figcaption>And Mr. Pieter (grand-nephew #27), quite the character</figcaption>
+      </figure>
+    </div>
+    <h2>August</h2>
+    <div class="grid">
+      <figure>
+        <img src="photos/20260816-111.jpg" width="1200" height="1600" loading="lazy" alt="One of the Tiffany windows at Blandford Church, Petersburg, VA">
+        <figcaption>One of the Tiffany windows at Blandford Church, Petersburg, VA</figcaption>
+      </figure>
+    </div>
+    <h2>September</h2>
+    <div class="grid">
+      <figure>
+        <img src="photos/20260903-104.jpg" width="1200" height="1600" loading="lazy" alt="Our niece Brenda with her son Nolan (#28) at the Iowa State Home Opener weekend">
+        <figcaption>Our niece Brenda with her son Nolan (#28) at the Iowa State Home Opener weekend</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260903-121.jpg" width="1184" height="1600" loading="lazy" alt="Our grand-niece Emily (#2) at the Home Opener weekend">
+        <figcaption>Our grand-niece Emily (#2) at the Home Opener weekend</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260917-100.jpg" width="1600" height="923" loading="lazy" alt="Dave&#x27;s sister Carol&#x27;s family at the Iowa State Home Opener (two were absent)">
+        <figcaption>Dave&#x27;s sister Carol&#x27;s family at the Iowa State Home Opener (two were absent)</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260909-156.jpg" width="1600" height="994" loading="lazy" alt="Our sibling reunion">
+        <figcaption>Our sibling reunion</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260924-192.jpg" width="1200" height="1600" loading="lazy" alt="The National Military Monument, USAA&#x27;s tribute to those who served, near the Lincoln Memorial. The pink bands are the red stripes of the flag, and the names of 42 million service members flow across it. You can look up a name to display on the side.">
+        <figcaption>The National Military Monument, USAA&#x27;s tribute to those who served, near the Lincoln Memorial. The pink bands are the red stripes of the flag, and the names of 42 million service members flow across it. You can look up a name to display on the side.</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260924-200.jpg" width="1200" height="1600" loading="lazy" alt="Dave with Army buddy Linwood. They served together in Germany in the late 1980s.">
+        <figcaption>Dave with Army buddy Linwood. They served together in Germany in the late 1980s.</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20260926-196.jpg" width="1200" height="1600" loading="lazy" alt="Visiting friends in Williamsburg, VA">
+        <figcaption>Visiting friends in Williamsburg, VA</figcaption>
+      </figure>
+    </div>
+    <h2>November</h2>
+    <div class="grid">
+      <figure>
+        <img src="photos/20261126-014.jpg" width="1200" height="1600" loading="lazy" alt="Our Thanksgiving table">
+        <figcaption>Our Thanksgiving table</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20261126-016.jpg" width="1200" height="1600" loading="lazy" alt="Set and ready for our guests">
+        <figcaption>Set and ready for our guests</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/20261126-030.jpg" width="1600" height="1200" loading="lazy" alt="Thanksgiving 2026 with Jane &amp; Chuck and our friends the Moriconis">
+        <figcaption>Thanksgiving 2026 with Jane &amp; Chuck and our friends the Moriconis</figcaption>
+      </figure>
+    </div>
   </main>
+  <dialog id="zoom"><img alt=""><p></p></dialog>
+  <script>
+    const z = document.getElementById('zoom');
+    document.querySelectorAll('figure img').forEach(i => i.addEventListener('click', () => {
+      z.querySelector('img').src = i.src;
+      z.querySelector('p').textContent = i.alt;
+      z.showModal();
+    }));
+    z.addEventListener('click', () => z.close());
+  </script>
 </body>
 </html>
